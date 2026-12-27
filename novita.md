@@ -1,6 +1,6 @@
 # Novità caso Garlasco
 
-Ultimi 7 giorni · orari in ora italiana · aggiornato il 26/12/2026 22:11
+Ultimi 7 giorni · orari in ora italiana · aggiornato il 27/12/2026 04:13
 
 ## sabato 26 dicembre 2026
 
@@ -173,8 +173,3 @@ Ultimi 7 giorni · orari in ora italiana · aggiornato il 26/12/2026 22:11
 - **22:36** · Mediaset Infinity · [Zona Bianca: L'intervista all'Avvocato Giada Bocellari, legale di Alberto Stasi Video - Mediaset Infinity](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGcteW0yd3E1cUx6UHJfSWhyUFl2aVdiSF80OTZvaXc2TUN2VzJXd2EzWXFVeFA4S2VYQ05jWFNjT21qQkRqN2tHakpYQkhpSmpUNGt6ZjdscXpZRXJ3b1FCV2FtMHM2Ylc0TkRnUnZRcEY2VGttM3VPTGJPQWZvdzR4YmZkRVY0QWh0TEtMckFnaFZtMjUyUEc3Tm9CVExmWUZzM0pxOFE0VkVKVkhNZDNWczJSY2xIVlNaOTdCdVhUMVJvNkxpUklHN3ZMNnc?oc=5)
 - **22:18** · DiariodelWeb.it · [Delitto di Garlasco, che cosa può decidere il Riesame sulle perquisizioni - DiariodelWeb.it](https://news.google.com/rss/articles/CBMihAFBVV95cUxOR0ZmMUZGOElQQlZWS0ZqOVNjdEhpZ2RLcWFFZEVFSVVpWXZGLUN1RjV0ajlRckw2amxNa3JTUWhxLWl5aUNZWXRvdVo4Ykx6dVJqNExsTWRjRDRFRTU2NGRYeDN2UGo2R0JRT1JZR1p5d1p3dXg3UWxHTzhObnVPc2NuZ2k?oc=5)
 - **16:07** · Gente IT · [Luciano Garofano, chi è l'ex re dei Ris tra Garlasco, Cogne e cold case: dubbi e nuove indagini - Gente IT](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZDFWWDZGSEMxbmhZVE9CUFJjbDVUeVlZUU9PQjNEa3ZXdkU1NkhrRXhuZWpIVzkyTndMS05rRGpVbl9nNktVblJoZVVTQmxBVzVtd2tCb3c1cGo1SWJhekpJNi1EbUQ2Tmo1NWJQQ0tjdC1YREtSZ3BlYk4waXp4WVktcHJQc0xUNm5DamE1dmJ3Q2FPZFdRNXZsQnRVN3JWWUVsRTBKQVhrM0FrUjduQTV6Vk02Nm1oNWdLdGdhYTFxZUZ2?oc=5)
-- **02:20** · Il Giorno · `intercettazion` · [Garlasco: dalle intercettazioni alle prove “occultate”: ora la partita passa ai giudici del Riesame - Il Giorno](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd0FCcm9tdE5uVTZ5ZWR6T2NfanZCSkJrX3Rsa1JHYzNUYWJyS0h3UkdXWkh0cS1IMVppZ2M5VlBRN1RJbWFoZGNZOHZCcUtxVTZiaUFqRFg3Y0FfV0IxUGRtdzM0enZhbnA5TWNleV9Pc3hDa202Q3lkUW9WTlN4T2F6Q2s2akVnc1Zxckt5eWpIYjVkTGc?oc=5)
-
-## sabato 19 dicembre 2026
-
-- **22:26** · DiariodelWeb.it · [Delitto di Garlasco, che cosa si attende dal Riesame e dalla Corte di Brescia - DiariodelWeb.it](https://news.google.com/rss/articles/CBMihAFBVV95cUxNai1xMnRFUzRtdTd5R0xHUE00WTJzckZRZlhUZGRydG9tSnkwMXBXZ05BV0c0ZEVTdjV2QU4xd2JUYmFDVEN4YXFGMmNKX3RsNV9rUzhiNE9yM0p2cFVwalM2VXRSYzE1cGk0R2xIVXBMZVBZd1I5VzhOTzY0S3lGckdqOXE?oc=5)
