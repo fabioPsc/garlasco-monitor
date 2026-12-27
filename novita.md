@@ -1,6 +1,10 @@
 # Novità caso Garlasco
 
-Ultimi 7 giorni · orari in ora italiana · aggiornato il 27/12/2026 13:17
+Ultimi 7 giorni · orari in ora italiana · aggiornato il 27/12/2026 20:16
+
+## domenica 27 dicembre 2026
+
+- **18:25** · Giornale La Voce · [Caso Garlasco, chi ha passato le carte su Sempio? Spunta un post-it accanto alla foto della villetta - Giornale La Voce](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZEJiSjI4ZzJhZk5qZUFWREN0YUwzbmtSV0hWS1pjNWhoTXJUVGg3RkV3TTVMQTZBYkhxOTlRd3R0emFYV3ZKa1E0TXVja2twbXNDaTRWVTZ0NGxILUZLbXZIUlpkYTM5aFo1V1Eya19lYk5FX2ZHdjN2ZU9VeFlMWFJuQ3FzYk51UFgyRWtSRllJYU1LVG11aGNuNi1Fc3ZMZ2pKenExYkZ2WWNDWU1GOTIwVW5aQlAtS3Bqb1Rua0NCTFRaall2OExTNF9pdHAwdy1GYW9wcnZqcXhESFVOMk5UN25qM2Y5N2JZ?oc=5)
 
 ## sabato 26 dicembre 2026
 
@@ -172,4 +176,3 @@ Ultimi 7 giorni · orari in ora italiana · aggiornato il 27/12/2026 13:17
 - **22:39** · Forche Caudine-Molisani · [Caso Garlasco, oggi a Pavia l’interrogatorio dell’ex generale del Ris Luciano Garofano - Forche Caudine-Molisani](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHA1THRFVlhqZTFCM3Y1am0zSE14ZlVoeHhRYkpUUVV1WUhjYk1vZVVMLVRBdkxUUy1QdXpXZmVoUDdwd2FjamE0SHREQlZuUkVYR0VJOHdzay1MX3lLYXVIcFJpVE94V0U4NU54bklKTkdVSVc5NE0za1FvbGFMRmNfeUVnZXpuUE9pRXZhbmx3YTk5LTZxWmFBZEVzZ3ViV2I1dHNSOTQwa1NIRmkycU0ydWU?oc=5)
 - **22:36** · Mediaset Infinity · [Zona Bianca: L'intervista all'Avvocato Giada Bocellari, legale di Alberto Stasi Video - Mediaset Infinity](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGcteW0yd3E1cUx6UHJfSWhyUFl2aVdiSF80OTZvaXc2TUN2VzJXd2EzWXFVeFA4S2VYQ05jWFNjT21qQkRqN2tHakpYQkhpSmpUNGt6ZjdscXpZRXJ3b1FCV2FtMHM2Ylc0TkRnUnZRcEY2VGttM3VPTGJPQWZvdzR4YmZkRVY0QWh0TEtMckFnaFZtMjUyUEc3Tm9CVExmWUZzM0pxOFE0VkVKVkhNZDNWczJSY2xIVlNaOTdCdVhUMVJvNkxpUklHN3ZMNnc?oc=5)
 - **22:18** · DiariodelWeb.it · [Delitto di Garlasco, che cosa può decidere il Riesame sulle perquisizioni - DiariodelWeb.it](https://news.google.com/rss/articles/CBMihAFBVV95cUxOR0ZmMUZGOElQQlZWS0ZqOVNjdEhpZ2RLcWFFZEVFSVVpWXZGLUN1RjV0ajlRckw2amxNa3JTUWhxLWl5aUNZWXRvdVo4Ykx6dVJqNExsTWRjRDRFRTU2NGRYeDN2UGo2R0JRT1JZR1p5d1p3dXg3UWxHTzhObnVPc2NuZ2k?oc=5)
-- **16:07** · Gente IT · [Luciano Garofano, chi è l'ex re dei Ris tra Garlasco, Cogne e cold case: dubbi e nuove indagini - Gente IT](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZDFWWDZGSEMxbmhZVE9CUFJjbDVUeVlZUU9PQjNEa3ZXdkU1NkhrRXhuZWpIVzkyTndMS05rRGpVbl9nNktVblJoZVVTQmxBVzVtd2tCb3c1cGo1SWJhekpJNi1EbUQ2Tmo1NWJQQ0tjdC1YREtSZ3BlYk4waXp4WVktcHJQc0xUNm5DamE1dmJ3Q2FPZFdRNXZsQnRVN3JWWUVsRTBKQVhrM0FrUjduQTV6Vk02Nm1oNWdLdGdhYTFxZUZ2?oc=5)
