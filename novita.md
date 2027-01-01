@@ -1,9 +1,10 @@
 # Novità caso Garlasco
 
-Ultimi 7 giorni · orari in ora italiana · aggiornato il 01/01/2027 11:26
+Ultimi 7 giorni · orari in ora italiana · aggiornato il 01/01/2027 20:11
 
 ## venerdì 1 gennaio 2027
 
+- **11:54** · Informatore Vigevanese · [Caso Garlasco, dopo 20 anni una storia irrisolta - Informatore Vigevanese](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVZuSkVwLWxQVTdMSnZKWFRjN3lrdk5zYm5IX01TMjVJVmZPeklSUDhSdVFXWWx5aEpabjBJQktwSmJFbVFYUFlzUTJjODhJZUt4RkZVQi1kdXZkdi1GR0tuNGM0XzViMHRNR3RzVXFidGo0LVZYQWIxSkRxdUVwaVZZZDNpQlhKSEp4OWU4amd0ZUR0a3FtWFI3YlJ0Qmt0eTFrQmd0cS1oVWdwamd3NWMySzlYODg?oc=5)
 - **07:09** · Adnkronos · [Da Garlasco a Fakir, sentenze e passaggi giudiziari chiave attesi per il 2027 - Adnkronos](https://news.google.com/rss/articles/CBMizgFBVV95cUxNSTZUY0dtOHhPMjMyMVFvclQ1YVM4bU9wcC1kQnF3aldEM1B4NEVlMUhRaGNuWEY1VVpsMlZ2M19lTXlDcWIzZXlZcTluZlNNYWc1RVlOMmpCV0ZSakpJRW9VOHpabHd5VlZhNGh4MXJNZGwydk1mUzM4MEYzSUF6NVR2eVEzcmstVld1WnJzV0hLaHZ4ZjJZbS1Tbm1mc1NhTW45Z0p0cTU5SE5HaVlxOS1BWUdDRmVLZTBKcS1iVXNqS1Vqc0MwRWtpYnM3QQ?oc=5)
 
 ## giovedì 31 dicembre 2026
@@ -11,6 +12,7 @@ Ultimi 7 giorni · orari in ora italiana · aggiornato il 01/01/2027 11:26
 - **16:57** · Milano Pavia NEWS · [Delitto di Garlasco, il 2027 sarà l’anno delle risposte ai tanti filoni d’inchiesta - Milano Pavia NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRDdtV1JUc25oZkc0SXhwclhQTnk1bnR3X0g0NVFtZjN1YTdIVWFnRWdJeU9rLWxKOWd5TFh6akVnaFRpdnZ2emRYbExiQUI1eVV1TUpkMW1lTTlDeXgwRjQzUjNPNGlkNDdGR3VneEg2NmoteDY1aVpyOWhiV0JRWTVpbHA4N2xhUnpfVXR4OHE0QVRTZkpxSW5fdTZTZ0ZwY25nbnpvWXUzSzIyT0dPeHdvTGx3MGFz?oc=5)
 - **16:57** · Milano Pavia NEWS · [Delitto di Garlasco, il 2027 sarà l’anno delle risposte ai tanti filoni d’inchiesta - Milano Pavia NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSm1aZEhJd2lQOG5qNE41UjNzWXZqcW5fbUFaU0xUZXQ5WVhkUU52LW9Bb01pZmR5TDYyWnp4MEM5ZXFmY2pmY3NBaUVPeVVvVzA1b1JJY1g1QnpXb2d3ZnRSSENXY0RjMm5pRmQ1N184V1c5b29UQTdRQVEydndlWGhhS3ZvTFRFMTUwTTJ2WWpTMEVxcDNuY0lKTnFlOVNlQWx5UzBQYVNhXzBmc3o0c1JGZG9VVUlNNWc?oc=5)
 - **12:34** · Howl.Link · [Garlasco, le indagini non sono finite: oltre Stasi e Sempio, le domande ancora aperte - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RdXJEam4zc2lNVGc0TW53ZTNJcjRnMHB2X0ZvVnl0Rk5LWTlDNEJUdWVuSlNid1dIYkFR?oc=5)
+- **11:00** · Torino Cronaca · [Garlasco, Sempio e l’ipotesi di un unico processo: cosa può succedere e quale sarebbe il ruolo di Angela Taccia - Torino Cronaca](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNTFwelFyOGdUZ3dvUTNCa0I5R255eTF1d25kOE0tcWN5b3k2V1F4ZTJCckpidjc0dTNVOTVMUjhoTnZOZlZXTHJxSGtwZU5sa2JNeGlwM1RaY3NJQlBaVjB1U2dKRElzeWJCOTZMT1N6MDBCVE5KUkRQTXdVdmg1cHI0WHhtZGZQQlJfYzd4Zjh0bVFzeFBUdVYyWU41dnotSExvaVkxZ2EwdmJaZHhPRzJNLV9JMk1OX21pQVhzOFBMd3lmSUZvT3VKYmRXTjFIODhMZWR4RFBHZmdhOXRIeWJUSURUbkQwemYzMXRxVWx5NTdU?oc=5)
 - **06:15** · Fanpage · [Garlasco, ipotesi unico processo per Sempio e ruolo di Taccia: cosa può succedere secondo l’esperto - Fanpage](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHJJRExZM0xVbWZBMU5iaVdLYmF4SEpBNEJ2TnNuUHZhSGxwdkswd0czeGdOV2xQemV3aXN0b2hZN0lPV21RM3BfOG9fSU5Idzh1MHdFS09VYU4tWWNRUzNiMks2V1pRZUtGY0dhUE14R2dzLXZzR2twdjB3a25id3lEb3FTZ2dURVV0Q1VrZTg2aVRac3hfV3BBd1lodUNJaW0xTlg4aUJjeS1EUmRXd1RNOWFQLXNkVm1DZjVCQTlUMWF6NDBNN2Fn?oc=5)
 
 ## mercoledì 30 dicembre 2026
@@ -85,6 +87,3 @@ Ultimi 7 giorni · orari in ora italiana · aggiornato il 01/01/2027 11:26
 ## venerdì 25 dicembre 2026
 
 - **23:23** · DiariodelWeb.it · `cassazione` · [Delitto di Garlasco, dopo il Riesame che cosa potrebbe decidere la Cassazione - DiariodelWeb.it](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTzhMNnhGbktfZjEzdWFIdDBSWmhFUWV5elZYMjA5ZHVRamg1czBFd2pKSWNYcFV5eVB3R25YZlpaUjM2dFA3LWM2b1pJd25kV1VOREVmOVREbTh1U0hiQlVsLW9talVkT3E0YjlCQ3M0Q0NmSGNKWG5HUjJBR3RDTUlVUENOb0FPN0VNZmt4U21ubUliTEhkYnl1QQ?oc=5)
-- **19:39** · Il Sole 24 ORE · `sentenza` · [Garlasco, Giada Bocellari: sentenza Stasi mise in discussione mio ideale giustizia - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb09zRjRua3VSWFNqdTZaOUd1ZnBNMExueDJLQlBTWG81OGNDdFFuTGcyUjIyaGVnNDlzZUROMlRmSHNHQXJVamNBSXM3ZnZNYW1WMjhudmdOQlVrNmZIZWItY2FwVmpQR0hQMlF1bTA5a2locjlZcHVibGRDYWlYUm5lTzZ1aGJkN28xY1BleDJpTG9KYno0RTNBdGhuMXMyLWhVS0lBTHU2NWxpbkE?oc=5)
-- **15:56** · Libero · [Garlasco, la svolta di Natale: il verdetto del Riesame, polemiche e la nuova vita di Stasi - Libero](https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2ZuY3pVWmMyaEdta0xIY2hUeFd1WmhCQVRPblpmMTVYOXZudHdZeHV2LXp6MVlxWWdTaTN4RlpXYzlaZlF1NDNjRmNpVzJ6b2FmMFFIZUtic1k1LVpuLW5VUi1MMmJYQmVFTnBJWmllUDBlS2VZY2FhckNUd09CY3d1cjZuWEFPYnE5Y3lnZEV0c2RxdGR4U2F1cHPSAaIBQVVfeXFMTWN6OWw4c0IzSXZ4OVNJWkVQUVVpX1dZbXljTVBmcVQ1RGZ1SXBVTWUyN25NZGpfS2IzX3pNSzc4clpIdTk5UnVMMnU0VTB4cHFGdWJGazhzZzN4RUNxMWFnNWhTSzd4dlNxOXVYaEcwcmN3ZVd2WnJvRVpRaHdXVzFKNFFfUnFldV9RTzRLeHdmbXgyMDVJSVpyS25nVDQ3M2FB?oc=5)
-- **13:17** · MilanoToday · [Caso Garlasco, respinti i ricorsi degli ex avvocati di Andrea Sempio sulle perquisizioni - MilanoToday](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVHBIS3M4eW44dTRQMDd2VW41SzNOYmJ3MUh2eVNLYVppQWdlbU4zaW9JY0pEOXRnbXpaem13c2UteHpBOUFYNjF0Y1hYUDc3eDFCOUduWU8yalNlelB0TlJVQVczXzNCQWNPdWRlQ2pLZkxBWjlUTFVRbHZxWm1iMFZ6X0FSR2lhQzRxcy1hZmk3bWs?oc=5)
