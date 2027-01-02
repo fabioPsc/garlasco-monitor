@@ -1,6 +1,6 @@
 # Novità caso Garlasco
 
-Ultimi 7 giorni · orari in ora italiana · aggiornato il 02/01/2027 02:45
+Ultimi 7 giorni · orari in ora italiana · aggiornato il 02/01/2027 10:43
 
 ## venerdì 1 gennaio 2027
 
