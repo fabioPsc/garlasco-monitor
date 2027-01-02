@@ -1,9 +1,10 @@
 # Novità caso Garlasco
 
-Ultimi 7 giorni · orari in ora italiana · aggiornato il 01/01/2027 20:11
+Ultimi 7 giorni · orari in ora italiana · aggiornato il 02/01/2027 02:45
 
 ## venerdì 1 gennaio 2027
 
+- **22:18** · DiariodelWeb.it · [Delitto di Garlasco, persona offesa e parte civile: che cosa cambia all’udienza di febbraio - DiariodelWeb.it](https://news.google.com/rss/articles/CBMivAFBVV95cUxPb0lOWENEcHNuem4xLWpjQ09yMTJVVzJUbmZ0aWVLTE54OFZ4TDJELVAwYVpuWk1Rb2ctSDJ5TUJKR0hSMFAxcWRtN2szQVE0UVRsVlktdVIyZm9RYmVJRDc4VnVzdjBRZEduNmVMWm83WjhnVUhHa3RKai0zSU5EQ3dKUXF4UWF6eWQ0VnZPMmhKLVVSbUl4Y1RzSnNQWndna1pIcUl2aHk5VkktTXcxWDQ3VjhMQ2Q5eloyNQ?oc=5)
 - **11:54** · Informatore Vigevanese · [Caso Garlasco, dopo 20 anni una storia irrisolta - Informatore Vigevanese](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVZuSkVwLWxQVTdMSnZKWFRjN3lrdk5zYm5IX01TMjVJVmZPeklSUDhSdVFXWWx5aEpabjBJQktwSmJFbVFYUFlzUTJjODhJZUt4RkZVQi1kdXZkdi1GR0tuNGM0XzViMHRNR3RzVXFidGo0LVZYQWIxSkRxdUVwaVZZZDNpQlhKSEp4OWU4amd0ZUR0a3FtWFI3YlJ0Qmt0eTFrQmd0cS1oVWdwamd3NWMySzlYODg?oc=5)
 - **07:09** · Adnkronos · [Da Garlasco a Fakir, sentenze e passaggi giudiziari chiave attesi per il 2027 - Adnkronos](https://news.google.com/rss/articles/CBMizgFBVV95cUxNSTZUY0dtOHhPMjMyMVFvclQ1YVM4bU9wcC1kQnF3aldEM1B4NEVlMUhRaGNuWEY1VVpsMlZ2M19lTXlDcWIzZXlZcTluZlNNYWc1RVlOMmpCV0ZSakpJRW9VOHpabHd5VlZhNGh4MXJNZGwydk1mUzM4MEYzSUF6NVR2eVEzcmstVld1WnJzV0hLaHZ4ZjJZbS1Tbm1mc1NhTW45Z0p0cTU5SE5HaVlxOS1BWUdDRmVLZTBKcS1iVXNqS1Vqc0MwRWtpYnM3QQ?oc=5)
 
@@ -83,7 +84,3 @@ Ultimi 7 giorni · orari in ora italiana · aggiornato il 01/01/2027 20:11
 - **17:30** · Libero · [Garlasco, il Natale più amaro di Sempio (10 anni dopo): la svolta nell'indagine, polemiche e perché rischia davvero di andare a processo - Libero](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeG80dDZkQkNYVGZibzB1U293ajVzc3VvU280MkVjaDZjb2JzSmtjZzZtaDVZSlJBaHJaZnp0MFlHdjFOZG5pSjRoeFVGcVU2Y2FkN2RUaUItYW1HbDFtdHRWSXJ4Y3FMUWQ3QTlYUHhoZjhocGd5SjQ3cE4xdFJKcVdqTzRUVl9v0gGOAUFVX3lxTFB1T29CUXRPbGlPQVExN2dzakZ5Y0Y5SHJpVWx0VUhZOEpLdEJIbEFZQVNVN3lpRnppTUhMV21fMDRaelQ3WlpNNHFlZmRQRi0wYWpOT1lfMVBzS2VubzF6R3FMWFRtSDVFd3BhWTlRRkN2OHpaZWdGM1hYdFpJNFpvUFA5aDVJajA1SHo2cGc?oc=5)
 - **16:44** · Insider.sm · [Garlasco, il giallo delle carte finite in mano a Garofano: spunta la pista della procura generale di Milano - Insider.sm](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0N2U1pWZWEwWlByQ3V2Z0xLN0ZNMXIxbEJHczVzUG5VY1RIWGhvMUhCdEpOcml3UFRVZ3pqVHBVNzJLN2hna3MtU0ZsQVlTVlYyWmxXVnNNT0ZqWC1qbW9HWk9QVjBub1B0RUVPWE45eUxocG5aelJLSDdCVFFPckdFZUIxVFNzVVJEWW8zUHl5NTA3NFZFSkZ3ZVNYUmhDNTNmN0xWYkUwS0JJSWtSUTRxU184dTl6NHZRakFtWkRKUjQ?oc=5)
 - **13:44** · Fanpage · [Garlasco, il giallo degli atti su Sempio in mano a Garofano: da un post-it sospetti sulla procura generale di Milano - Fanpage](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQVFPWmhVaWhQeVdIU29oeFBWaVhaNW1oS3VWNHNkR3BXMWk3ZGY2aUF5Q0N2WnFra0dmcGxjUDhqTjVKYWVZMDg5QTNwSlczM1NIak9VTjNyRzZjSk02N09qMlF3cWhzcW5uTmNxOGhIZ2IxNjNLdWc2SFVWbjlpdXMzSmZSY01leW5kVHR5TG5kNTVfczlFUXNhMW5Razk2NnRVeVJsUV9IT0llVVVSQ3I5NWJQTkR5RzR2bHc5UjdVY25qc2pLSi1uTjdNTkMwMGVvR2JOVlc3UXh6Y0ZPdGln?oc=5)
-
-## venerdì 25 dicembre 2026
-
-- **23:23** · DiariodelWeb.it · `cassazione` · [Delitto di Garlasco, dopo il Riesame che cosa potrebbe decidere la Cassazione - DiariodelWeb.it](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTzhMNnhGbktfZjEzdWFIdDBSWmhFUWV5elZYMjA5ZHVRamg1czBFd2pKSWNYcFV5eVB3R25YZlpaUjM2dFA3LWM2b1pJd25kV1VOREVmOVREbTh1U0hiQlVsLW9talVkT3E0YjlCQ3M0Q0NmSGNKWG5HUjJBR3RDTUlVUENOb0FPN0VNZmt4U21ubUliTEhkYnl1QQ?oc=5)
